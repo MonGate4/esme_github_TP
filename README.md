@@ -31,3 +31,11 @@ et les types d'utilisateurs.
 ### Credits
 Projet réalisé dans le cadre du TP GitHub - ESME
 Repository original : https://github.com/MonGate4/esme_github_TP
+It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+
+### Auteur
+Emily Arneodo - ESME 2026
+
+### Langage
+Python 3
+
