@@ -1,13 +1,12 @@
 >**Note**: Please **fork** the current repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
 
-### Date created
-Include the date you created this project an### Date created
-05/05/2025
+### Installation
+Pour lancer le projet, vous avez besoin de Python 3 installé sur votre machine.
+Lancez le fichier avec la commande : python bikeshare.py
 
 ### Project Title
 BikeShare Data Analysis
 
-### Description
 ### Date created
 05/05/2025
 
