@@ -17,3 +17,6 @@ It's important to give proper credit. Add links to any repo that inspired you or
 
 ### Auteur
 Emily Arneodo - ESME 2026
+
+### Langage
+Python 3
