@@ -7,7 +7,6 @@ Include the date you created this project an### Date created
 ### Project Title
 BikeShare Data Analysis
 
-### Description
 ### Date created
 05/05/2025
 
